@@ -15,6 +15,13 @@ Nuestro diseño esta basado en una serpiente róbotica que vimos en YouTube del 
 
 ![ajolote](https://github.com/user-attachments/assets/e32d0b2c-dd8e-4bd1-8a53-f8ae3bba5927)
 
+Movimiento serpenteante:
+
+![WhatsApp Video 2024-12-09 at 12 00 18](https://github.com/user-attachments/assets/3d9e7a8b-7405-4e2f-9b08-44e2c1f17e75)
+
+Movimiento cuadrupedo:
+
+
 
 Página de donde hemos sacado parte del diseño:
 https://www.instructables.com/Bioinspired-Robotic-Snake/
