@@ -27,6 +27,8 @@ Movimiento cuadrupedo:
 Página de donde hemos sacado parte del diseño:
 https://www.instructables.com/Bioinspired-Robotic-Snake/
 
+
+
 ***
 
 ## Desarrollo
