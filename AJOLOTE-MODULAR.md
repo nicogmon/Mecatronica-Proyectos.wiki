@@ -11,6 +11,14 @@
 
 ## Diseño
 
+Nuestro diseño esta basado en una serpiente róbotica que vimos en YouTube del canal Will Donaldson, sin embargo nuestro diseño trata de ser un ajolote. Con el objetivo de utilizar tanto el movimiento serpenteante como el movimiento de los cuadrúpedos, hemos elegido este animal, ya que dependiendo de sus necesidades puede usar tanto uno como el otro. 
+
+![ajolote](https://github.com/user-attachments/assets/e32d0b2c-dd8e-4bd1-8a53-f8ae3bba5927)
+
+
+Página de donde hemos sacado parte del diseño:
+https://www.instructables.com/Bioinspired-Robotic-Snake/
+
 ***
 
 ## Desarrollo
