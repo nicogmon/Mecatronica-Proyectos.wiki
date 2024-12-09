@@ -21,6 +21,7 @@ Movimiento serpenteante:
 
 Movimiento cuadrupedo:
 
+![WhatsApp Video 2024-12-09 at 12 14 10](https://github.com/user-attachments/assets/d3dedce1-309e-46d7-8cae-603e5da69bcc)
 
 
 Página de donde hemos sacado parte del diseño:
