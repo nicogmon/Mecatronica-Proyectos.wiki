@@ -31,6 +31,7 @@ Para realizar la parte principal de la cara realizamos una serie de operaciones 
 ![Screenshot from 2024-12-10 20-17-44](https://github.com/user-attachments/assets/f8c0d465-2e9e-4ae3-84cb-0e07c0ed21ca)
 
 Una vez obtenida se realiza una operación de redondeado de bordes para obtener el resultado final que supone la pieza principal de la cabeza:
+
 ![Screenshot from 2024-12-10 20-14-54](https://github.com/user-attachments/assets/55465bb2-cd82-40f5-8207-ee5da433201d)
 
 Para la boca del ajolote consideramos que la mejor opción sería utilizar un toro de revolución quedando de la siguiente forma:
@@ -57,6 +58,7 @@ A partir de este hacemos extrusión y redondemos, generamos copias y las colocal
 
 ![Screenshot from 2024-12-10 20-37-38](https://github.com/user-attachments/assets/51d3292c-2b63-4c9a-9895-d22e2e72d83b)
 
+![Screencast from 2024-12-10 21-20-38](https://github.com/user-attachments/assets/9159d8b4-a74f-4346-9b3c-6da8b5202a94)
 
 
 
@@ -73,6 +75,9 @@ Con extrusión y redondeo:
 ![Screenshot from 2024-12-10 20-57-02](https://github.com/user-attachments/assets/b08e59ca-22f8-41e2-a8c0-0adfe44749ae)
 
 ![Screenshot from 2024-12-10 21-00-23](https://github.com/user-attachments/assets/6a81f16e-e6a7-44c2-aa30-12bd64f735ce)
+
+![Screencast from 2024-12-10 21-19-42](https://github.com/user-attachments/assets/dd13112f-ba84-4cf1-9b02-8473587c679d)
+
 
 Las patas debido a un fallo de cálculo se deben escalar a un mayor tamaño ya que no hemos podido colocarlas en el lugar pensado inicialmente sino más arriba, esto hace que necesitemos un mayor tamaño.
 
