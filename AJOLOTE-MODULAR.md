@@ -57,6 +57,9 @@ A partir de este hacemos extrusión y redondemos, generamos copias y las colocal
 
 ![Screenshot from 2024-12-10 20-37-38](https://github.com/user-attachments/assets/51d3292c-2b63-4c9a-9895-d22e2e72d83b)
 
+
+
+
 ### Patas
 
 Para poder realizar el movimiento de caminar, hemos diseñado patas a partir de los siguientes sketch. El primero tiene un apoyo plano de 15mm y el segundo de 20mm, finalmente nos decantaríamos por el grande para asegurar el apoyo en el movimiento. Además, para tratar de hacer que su superficie de apoyo sea lo más continua durante el movimiento, hemos realizado un diseño curvo en la parte trasera de las patas:
