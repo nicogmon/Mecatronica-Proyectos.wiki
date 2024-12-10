@@ -59,6 +59,21 @@ A partir de este hacemos extrusión y redondemos, generamos copias y las colocal
 
 ### Patas
 
+Para poder realizar el movimiento de caminar, hemos diseñado patas a partir de los siguientes sketch. El primero tiene un apoyo plano de 15mm y el segundo de 20mm, finalmente nos decantaríamos por el grande para asegurar el apoyo en el movimiento. Además, para tratar de hacer que su superficie de apoyo sea lo más continua durante el movimiento, hemos realizado un diseño curvo en la parte trasera de las patas:
+
+![Screenshot from 2024-12-10 20-48-59](https://github.com/user-attachments/assets/f5bd5a1c-91bb-4bb2-8b78-0730916653d8)
+
+![Screenshot from 2024-12-10 20-59-55](https://github.com/user-attachments/assets/c2cb26c4-010e-4562-99b2-2eafd593a52f)
+
+Con extrusión y redondeo:
+
+![Screenshot from 2024-12-10 20-57-02](https://github.com/user-attachments/assets/b08e59ca-22f8-41e2-a8c0-0adfe44749ae)
+
+![Screenshot from 2024-12-10 21-00-23](https://github.com/user-attachments/assets/6a81f16e-e6a7-44c2-aa30-12bd64f735ce)
+
+
+
+
 Página de donde hemos sacado parte del diseño:
 https://www.instructables.com/Bioinspired-Robotic-Snake/
 
