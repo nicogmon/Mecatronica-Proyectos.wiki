@@ -71,7 +71,7 @@ Con extrusión y redondeo:
 
 ![Screenshot from 2024-12-10 21-00-23](https://github.com/user-attachments/assets/6a81f16e-e6a7-44c2-aa30-12bd64f735ce)
 
-
+Las patas debido a un fallo de cálculo se deben escalar a un mayor tamaño ya que no hemos podido colocarlas en el lugar pensado inicialmente sino más arriba, esto hace que necesitemos un mayor tamaño.
 
 
 Página de donde hemos sacado parte del diseño:
