@@ -92,6 +92,7 @@ https://www.instructables.com/Bioinspired-Robotic-Snake/
 ## Desarrollo  
 
 ## Dificultades 
+
 ### Servos no controlados en posición
 Para el desarrollo de este proyecto, se había previsto el uso de servomotores capaces de ser controlados en posición, lo que permitiría establecer posiciones específicas y, con ello, facilitar el diseño del movimiento tipo serpiente. Sin embargo, debido a un error al revisar las especificaciones de los motores, asumimos que, a pesar de tratarse del modelo que permite girar 360 grados, estos también podían controlarse en posición, tal como habíamos observado en ejemplos de este modelo. No obstante, resultó que los motores adquiridos eran de 180 grados de rotación y, efectivamente, podían controlarse en posición.  
   
@@ -111,6 +112,18 @@ Para solucionar este problema, decidimos utilizar una batería diseñada para dr
 
 En este caso, la batería utilizada tiene un voltaje de 11.1 V y una capacidad de 2.8 Ah, lo que resulta suficiente para alimentar correctamente los servomotores y garantizar su funcionamiento adecuado.
 
+### Agarre  
+Una vez logrado un movimiento que consideramos correcto, necesitábamos que dicho movimiento del robot generara un desplazamiento. Sin embargo, debido a la baja fricción del material PLA con el que se imprimieron las piezas, el movimiento del robot solo lograba que este se contrajera y expandiera, sin conseguir desplazarse.
+
+Para lograr el desplazamiento, era necesario que la fricción ejercida durante la contracción fuera lo suficientemente baja como para evitar que el robot retrocediera, mientras que, al expandirse, debía generarse una fricción suficiente para impulsarlo hacia adelante.
+
+En primer lugar, analizamos el robot para determinar qué parte o partes debían tener fricción o adherencia con el suelo y cuáles debían enfocarse en proporcionar estabilidad.
+
+Realizamos varias pruebas con materiales que podían aumentar el rozamiento con el suelo. Primero, recubrimos las piezas traseras con látex, como el utilizado en guantes quirúrgicos, pero el resultado no fue satisfactorio. Aunque se incrementó ligeramente el rozamiento, no fue suficiente para generar un desplazamiento aceptable. Posteriormente, repetimos la prueba aplicando el látex en la parte delantera y, finalmente, en ambas partes; sin embargo, seguimos sin obtener un resultado satisfactorio, ya que la fricción generada era similar tanto en los movimientos de contracción como en los de extensión, impidiendo el desplazamiento.
+
+Descartamos la opción del látex y decidimos añadir pequeños fragmentos de silicona caliente en forma de gotas. De esta manera, buscamos crear una especie de pendiente que permitiera al robot deslizarse durante la contracción y, al extenderse, ejercer una fricción más fuerte en la dirección opuesta.
+
+Al aplicar silicona en la parte trasera del robot, logramos que este finalmente se desplazara, aunque la idea de la pendiente no se materializó como teóricamente habíamos planteado. A pesar de ello, la solución resultó efectiva, permitiendo un cierto grado de movimiento.
 
 ***
 
