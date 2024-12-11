@@ -91,21 +91,25 @@ https://www.instructables.com/Bioinspired-Robotic-Snake/
 
 ## Desarrollo  
 
-### Dificultades 
-## Servos no controlados en posición
+## Dificultades 
+### Servos no controlados en posición
 Para el desarrollo de este proyecto, se había previsto el uso de servomotores capaces de ser controlados en posición, lo que permitiría establecer posiciones específicas y, con ello, facilitar el diseño del movimiento tipo serpiente. Sin embargo, debido a un error al revisar las especificaciones de los motores, asumimos que, a pesar de tratarse del modelo que permite girar 360 grados, estos también podían controlarse en posición, tal como habíamos observado en ejemplos de este modelo. No obstante, resultó que los motores adquiridos eran de 180 grados de rotación y, efectivamente, podían controlarse en posición.  
   
 Esta discrepancia nos sorprendió, ya que, aunque el modelo de referencia del motor era el mismo, las especificaciones variaban. La diferencia radica en que el modelo de 360 grados no incluye el potenciómetro necesario para controlar la posición, a diferencia del modelo de 180 grados.  
 
 Este contratiempo ha complicado la programación del movimiento, ya que ahora debemos ajustar el control basándonos en tiempos y la potencia comandada a los diferentes motores, en lugar de trabajar directamente con posiciones específicas.  
 
-## Voltaje y Amperaje insuficiente(añadir amperaje que suministran ambas cosas )
+### Voltaje y Amperaje insuficiente(añadir amperaje que suministran ambas cosas )
 
 En la idea inicial, la energía eléctrica sería suministrada por un portapilas incluido en el kit BQ Zum, del cual hemos aprovechado la placa base. Sin embargo, al comenzar a probar los servomotores, nos dimos cuenta de que la potencia proporcionada por esta fuente no era suficiente para que los servos funcionaran correctamente.
 
 Al realizar mediciones, observamos que el voltaje entregado por el portapilas no era demasiado bajo, situándose entre 6 y 7 voltios. No obstante, tras investigar un poco, descubrimos que tanto la calidad de las pilas como el diseño del portapilas podían limitar el amperaje que este podía suministrar.
 
-Durante las pruebas, notamos que los servos realizaban movimientos incoherentes. Este comportamiento se debía a que la placa base se reiniciaba debido a la caída de tensión en el circuito, provocada por la demanda de corriente de los servos. Este problema era especialmente evidente durante el arranque de los servos, ya que, al comenzar a moverse, requieren una alta cantidad de potencia que el portapilas y la placa no eran capaces de suministrar.
+Durante las pruebas, notamos que los servos realizaban movimientos incoherentes. Este comportamiento se debía a que la placa base se reiniciaba debido a la caída de tensión en el circuito, provocada por la demanda de corriente de los servos. Este problema era especialmente evidente durante el arranque de los servos, ya que, al comenzar a moverse, requieren una alta cantidad de potencia que el portapilas y la placa no eran capaces de suministrar.  
+
+Para solucionar este problema, decidimos utilizar una batería diseñada para drones, asegurándonos de que pudiera proporcionar la potencia necesaria para nuestros motores. Estas baterías están fabricadas para alimentar motores con una potencia significativamente mayor que la requerida por nuestros servomotores.
+
+En este caso, la batería utilizada tiene un voltaje de 11.1 V y una capacidad de 2.8 Ah, lo que resulta suficiente para alimentar correctamente los servomotores y garantizar su funcionamiento adecuado.
 
 
 ***
