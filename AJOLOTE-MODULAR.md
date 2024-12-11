@@ -125,6 +125,13 @@ Descartamos la opción del látex y decidimos añadir pequeños fragmentos de si
 
 Al aplicar silicona en la parte trasera del robot, logramos que este finalmente se desplazara, aunque la idea de la pendiente no se materializó como teóricamente habíamos planteado. A pesar de ello, la solución resultó efectiva, permitiendo un cierto grado de movimiento.
 
+### Movimiento con ruedas
+Una de las primeras ideas que tuvimos para lograr el movimiento fue utilizar ruedas colocadas en la parte inferior de nuestro ajolote, con el objetivo de facilitar el desplazamiento de una manera más sencilla.
+
+Debido al elevado costo de ruedas especialmente diseñadas para esta tarea, decidimos experimentar con rodamientos sobrantes de la estructura del robot. Para mejorar su agarre, les aplicamos una capa de silicona. Dado que solo disponíamos de cuatro rodamientos, los colocamos en pares: dos en la parte delantera y dos en la parte trasera.
+
+Sin embargo, debido a la forma en que habíamos diseñado las ruedas y a su sistema de fijación, estas solo permitían movimiento en una única dirección. Esto, sumado al tipo de movimiento diseñado dados los problemas previamente mencionados, hizo que las ruedas fueran altamente ineficientes. Además, generaban una gran inestabilidad que provocaba que el robot cayera hacia un costado, dejándolo inutilizable.
+
 ***
 
 ## Montaje
