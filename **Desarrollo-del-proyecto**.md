@@ -1,5 +1,3 @@
-## Desarrollo del proyecto
-
 ### Dificultades 
 
 ### Servos no controlados en posición
