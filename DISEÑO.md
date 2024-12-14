@@ -51,6 +51,7 @@ A partir de este hacemos extrusión y redondemos, generamos copias y las colocal
 ![Screencast from 2024-12-10 21-20-38](https://github.com/user-attachments/assets/9159d8b4-a74f-4346-9b3c-6da8b5202a94)
 
 
+![Screenshot from 2024-12-14 19-28-05](https://github.com/user-attachments/assets/cbf638cd-65d5-4a36-829b-a932057be2ec)
 
 ### **PATAS**
 
