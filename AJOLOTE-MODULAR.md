@@ -5,7 +5,24 @@
 
 ***
 
+
+
+## Presupuesto 
+
+
+| Pieza                              | Unidades | Precio/unidad | Total  |
+|------------------------------------|----------|---------------|--------|
+| Servo Mg996r                       | 10       | 3,35€         | 33,52€ |
+| Rodamientos de Bolas 608zz         | 20       | 0,40€         | 8€     |
+| Filamento PLA+ 1.75 1KG Blanco     | 1        | 16€           | 16€    |
+| Tornillos philips con tuerca       | 28       | 0,06€         | 1,58€  |
+| Placa bq zum core                  | 1        | 60€           | 60€    |
+| Batería floureon 3s 11.1 v 2800mAh | 1        | 20€           | 20€    |
+| **TOTAL**                          |          |               | 139,10€|
+
+
 ## Montaje
+
 ![11 1V (2)](https://github.com/user-attachments/assets/35a8e4d6-4fe1-4d8a-b9b4-4eeea7ef9f02)
 
 ![image](https://github.com/user-attachments/assets/e5b70cfd-eff7-4760-92ce-9a0770b17546)
