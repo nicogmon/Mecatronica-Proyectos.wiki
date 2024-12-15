@@ -84,6 +84,8 @@ Añadir que aunque nosotros hemos usado el diseño de las patas sin agujero para
 
 Como hemos dicho anteriormente las patas en un principio iban a estar a los laterales de los eslabones, sin embargo esta idea fue descartada, ya que en dicho sitio, el movimiento serpenteante del ajolote podía chocar con los motores y además la superficie donde habia que pegarlos era escasa. Por tanto diseñamos estos soportes que van encima de 2 de los modulos con los motores atornillados a estos.
 
+La pieza se compone de una base con 4 paredes en las esquinas con agujeros para los tornillos:
+
 ![image](https://github.com/user-attachments/assets/ff406c51-2730-4451-95c7-a129f49b2812)
 
 ![Screencast from 2024-12-15 19-58-53](https://github.com/user-attachments/assets/1141d0ce-941f-4845-aef0-af88e4b14a6b)
