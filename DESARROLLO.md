@@ -107,7 +107,7 @@ Para solucionar este problema, decidimos utilizar una batería diseñada para dr
 
 En este caso, la batería utilizada tiene un voltaje de 11.1 V y una capacidad de 2.8 Ah, lo que resulta suficiente para alimentar correctamente los servomotores y garantizar su funcionamiento adecuado.
 
-#### _Agarre_
+### _Agarre_
 Una vez logrado un movimiento que consideramos correcto, necesitábamos que dicho movimiento del robot generara un desplazamiento. Sin embargo, debido a la baja fricción del material PLA con el que se imprimieron las piezas, el movimiento del robot solo lograba que este se contrajera y expandiera, sin conseguir desplazarse.
 
 Para lograr el desplazamiento, era necesario que la fricción ejercida durante la contracción fuera lo suficientemente baja como para evitar que el robot retrocediera, mientras que, al expandirse, debía generarse una fricción suficiente para impulsarlo hacia adelante.
@@ -120,7 +120,7 @@ Descartamos la opción del látex y decidimos añadir pequeños fragmentos de si
 
 Al aplicar silicona en la parte trasera del robot, logramos que este finalmente se desplazara, aunque la idea de la pendiente no se materializó como teóricamente habíamos planteado. A pesar de ello, la solución resultó efectiva, permitiendo un cierto grado de movimiento.
 
-#### _Movimiento con ruedas_
+### _Movimiento con ruedas_
 Una de las primeras ideas que tuvimos para lograr el movimiento fue utilizar ruedas colocadas en la parte inferior de nuestro ajolote, con el objetivo de facilitar el desplazamiento de una manera más sencilla.
 
 Debido al elevado costo de ruedas especialmente diseñadas para esta tarea, decidimos experimentar con rodamientos sobrantes de la estructura del robot. Para mejorar su agarre, les aplicamos una capa de silicona. Dado que solo disponíamos de cuatro rodamientos, los colocamos en pares: dos en la parte delantera y dos en la parte trasera.
