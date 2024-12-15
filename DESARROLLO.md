@@ -14,7 +14,14 @@
 
 ## Montaje
 
+
+
 ## Módulos
+
+Para las patas hemos tenido que hacer un agujero que atravesase la pata por la parte superior. Hemos unido el tornillo a los motores por dicho agujero y lo hemos fijado con superglue para asegurar que el movimiento del tornillo coincidiese a la perfección con el del motor
+
+![WhatsApp Image 2024-12-15 at 19 39 26](https://github.com/user-attachments/assets/4c3c061e-b6c7-453f-87fe-32c2dc14f3e7)
+
 ### _**Eslabones**_  
 Los eslabones que conforman el cuerpo de nuestro ajolote están impresos en 3D utilizando el PLA mencionado anteriormente. En nuestro caso, tuvimos que limar el enganche con forma de hélice/pala de la pieza, ya que las hélices del motor no encajaban correctamente.
 
