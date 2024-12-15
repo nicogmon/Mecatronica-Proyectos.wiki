@@ -16,7 +16,7 @@
 
 
 
-## Módulos
+### Módulos
 
 ### _**Eslabones**_  
 Los eslabones que conforman el cuerpo de nuestro ajolote están impresos en 3D utilizando el PLA mencionado anteriormente. En nuestro caso, tuvimos que limar el enganche con forma de hélice/pala de la pieza, ya que las hélices del motor no encajaban correctamente.
