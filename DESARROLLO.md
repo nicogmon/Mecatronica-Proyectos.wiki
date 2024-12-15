@@ -18,7 +18,7 @@
 
 ### Módulos
 
-### _**Eslabones**_  
+#### _**Eslabones**_  
 Los eslabones que conforman el cuerpo de nuestro ajolote están impresos en 3D utilizando el PLA mencionado anteriormente. En nuestro caso, tuvimos que limar el enganche con forma de hélice/pala de la pieza, ya que las hélices del motor no encajaban correctamente.
 
 Para poder añadir el motor, es necesario intercambiar la tapa inferior del motor por la que hemos adjuntado en nuestro repositorio, la cual también deberá imprimirse en 3D. Esta nueva pieza incorpora un enganche tubular que permite insertar el rodamiento necesario para que la pieza gire de manera correcta y controlada.  
@@ -44,7 +44,7 @@ Pasos:
 
 
 
-### _**Patas**_  
+#### _**Patas**_  
 El montaje de las patas involucrará un soporte que también deberá imprimirse en 3D, dos motores y dos patas por cada soporte.
 
 **_Material_**:  
@@ -66,10 +66,10 @@ El montaje de las patas involucrará un soporte que también deberá imprimirse 
 
 ![WhatsApp Image 2024-12-15 at 19 39 26](https://github.com/user-attachments/assets/4c3c061e-b6c7-453f-87fe-32c2dc14f3e7)
 
-### _**Cabeza**_
+#### _**Cabeza**_
 El montaje de la cabeza es sencillo: solo se debe imprimir la pieza y asegurarla con silicona caliente o un pegamento similar en la parte trasera de la primera pieza del cuerpo de nuestro ajolote.
 
-### _**Placa**_  
+#### _**Placa**_  
 Se ha diseñado un soporte bastante generalista para placas tipo Arduino, que consta de una base y tres salientes cilíndricos que sujetan la placa a través de los taladros que suelen tener. Este soporte también se sujetará a la parte superior del ajolote de manera que no pueda resultar dañado durante el movimiento del mismo. 
 
 
