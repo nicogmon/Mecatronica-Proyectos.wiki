@@ -74,9 +74,16 @@ El montaje de la cabeza es sencillo: solo se debe imprimir la pieza y asegurarla
 
 
 
-### _**Circuito**_
+### _**Circuito**_  
 
-![11 1V (2)](https://github.com/user-attachments/assets/35a8e4d6-4fe1-4d8a-b9b4-4eeea7ef9f02)
+Mostramos la configuración en la placa bq Zum Core. Como se observa, los cinco motores encargados del movimiento de oruga están conectados en la parte izquierda, utilizando los pines 6, 7, 8, 9 y 10, mientras que los cuatro motores correspondientes al movimiento de las patas están conectados a los pines 1, 2, 3 y 4. Esta configuración es orientativa y los pines descritos pueden modificarse según las necesidades del proyecto.
+
+Por otra parte, dada la necesidad de alimentación de los motores, utilizaremos dos baterías. Una de las baterías alimentará exclusivamente la placa, siendo esta un portapilas de 8 pilas AAA. Además, se proporcionará corriente con la batería de litio mencionada en las especificaciones, conectando el terminal positivo a la entrada VIN y el terminal negativo a uno de los pines GND adyacentes.  
+
+![11 1V (2)](https://github.com/user-attachments/assets/35a8e4d6-4fe1-4d8a-b9b4-4eeea7ef9f02)  
+
+Para nuestro desarrollo, la placa utilizada ha sido la anteriormente descrita, pero también podemos usar placas como la Arduino Uno. En este caso, debemos tener en cuenta que la potencia de la batería de litio deberá suministrarse a través de una protoboard, de manera que conectemos cada motor a la corriente de la batería. En este escenario, solo conectamos directamente a la placa los pines correspondientes a la transmisión de datos, por los cuales realizaremos el control de los motores.
+
 
 ![image](https://github.com/user-attachments/assets/e5b70cfd-eff7-4760-92ce-9a0770b17546)
 
