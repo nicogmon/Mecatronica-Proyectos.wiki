@@ -33,9 +33,13 @@ Para poder añadir el motor, es necesario intercambiar la tapa inferior del moto
 Pasos:   
 1. Cambiar la tapa inferior del motor.  
 2. Introducir y asegurar el motor en la parte trasera de las piezas modulares utilizando tornillos de métrica 3.  
-3. Insertar el rodamiento en el enganche que acabamos de añadir.  
-4. Acoplar la siguiente pieza modular: insertar el rodamiento en el taladro circular de la bifurcación y asegurar la pieza enganchando la hélice. Finalmente, atornillar dicha hélice al motor utilizando los tornillos incluidos con el motor.  
+3. Acoplar la siguiente pieza modular: insertar el enganche del rodamiento en el taladro circular de la bifurcación y el engranaje del motor en la ranura superior. Insertar el rodamiento en el enganche que acabamos de añadir.  
+4. Insertar el rodamiento en el enganche que atraviesa el taladro mencionado anteriormente.   Finalmente, atornillar dicha hélice al motor utilizando los tornillos incluidos con el motor.
+5.  Finalmente, atornillar la hélice al motor utilizando los tornillos incluidos con el mismo.
   
+![1 (1)](https://github.com/user-attachments/assets/3203325c-e4f4-475f-9183-1262ed35e895)
+
+
 
 ### _**Patas**_  
 El montaje de las patas involucrará un soporte que también deberá imprimirse en 3D, dos motores y dos patas por cada soporte.
