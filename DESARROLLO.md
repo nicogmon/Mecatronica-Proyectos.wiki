@@ -1,13 +1,13 @@
 ## Dificultades 
 
-#### Servos no controlados en posición
+### _Servos no controlados en posición_
 Para el desarrollo de este proyecto, se había previsto el uso de servomotores capaces de ser controlados en posición, lo que permitiría establecer posiciones específicas y, con ello, facilitar el diseño del movimiento tipo serpiente. Sin embargo, debido a un error al revisar las especificaciones de los motores, asumimos que, a pesar de tratarse del modelo que permite girar 360 grados, estos también podían controlarse en posición, tal como habíamos observado en ejemplos de este modelo. No obstante, resultó que los motores adquiridos eran de 180 grados de rotación y, efectivamente, podían controlarse en posición.  
   
 Esta discrepancia nos sorprendió, ya que, aunque el modelo de referencia del motor era el mismo, las especificaciones variaban. La diferencia radica en que el modelo de 360 grados no incluye el potenciómetro necesario para controlar la posición, a diferencia del modelo de 180 grados.  
 
 Este contratiempo ha complicado la programación del movimiento, ya que ahora debemos ajustar el control basándonos en tiempos y la potencia comandada a los diferentes motores, en lugar de trabajar directamente con posiciones específicas.  
 
-#### Voltaje y Amperaje insuficiente(añadir amperaje que suministran ambas cosas )
+### _Voltaje y Amperaje insuficiente_
 
 En la idea inicial, la energía eléctrica sería suministrada por un portapilas incluido en el kit BQ Zum, del cual hemos aprovechado la placa base. Sin embargo, al comenzar a probar los servomotores, nos dimos cuenta de que la potencia proporcionada por esta fuente no era suficiente para que los servos funcionaran correctamente.
 
@@ -19,7 +19,7 @@ Para solucionar este problema, decidimos utilizar una batería diseñada para dr
 
 En este caso, la batería utilizada tiene un voltaje de 11.1 V y una capacidad de 2.8 Ah, lo que resulta suficiente para alimentar correctamente los servomotores y garantizar su funcionamiento adecuado.
 
-#### Agarre  
+#### _Agarre_
 Una vez logrado un movimiento que consideramos correcto, necesitábamos que dicho movimiento del robot generara un desplazamiento. Sin embargo, debido a la baja fricción del material PLA con el que se imprimieron las piezas, el movimiento del robot solo lograba que este se contrajera y expandiera, sin conseguir desplazarse.
 
 Para lograr el desplazamiento, era necesario que la fricción ejercida durante la contracción fuera lo suficientemente baja como para evitar que el robot retrocediera, mientras que, al expandirse, debía generarse una fricción suficiente para impulsarlo hacia adelante.
@@ -32,7 +32,7 @@ Descartamos la opción del látex y decidimos añadir pequeños fragmentos de si
 
 Al aplicar silicona en la parte trasera del robot, logramos que este finalmente se desplazara, aunque la idea de la pendiente no se materializó como teóricamente habíamos planteado. A pesar de ello, la solución resultó efectiva, permitiendo un cierto grado de movimiento.
 
-#### Movimiento con ruedas
+#### _Movimiento con ruedas_
 Una de las primeras ideas que tuvimos para lograr el movimiento fue utilizar ruedas colocadas en la parte inferior de nuestro ajolote, con el objetivo de facilitar el desplazamiento de una manera más sencilla.
 
 Debido al elevado costo de ruedas especialmente diseñadas para esta tarea, decidimos experimentar con rodamientos sobrantes de la estructura del robot. Para mejorar su agarre, les aplicamos una capa de silicona. Dado que solo disponíamos de cuatro rodamientos, los colocamos en pares: dos en la parte delantera y dos en la parte trasera.
