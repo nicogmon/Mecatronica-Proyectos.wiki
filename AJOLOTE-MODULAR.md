@@ -74,7 +74,7 @@ El montaje de la cabeza es sencillo: solo se debe imprimir la pieza y asegurarla
 
 
 
-### _**Circuito**_  
+## _**Circuito**_  
 
 Mostramos la configuración en la placa bq Zum Core. Como se observa, los cinco motores encargados del movimiento de oruga están conectados en la parte izquierda, utilizando los pines 6, 7, 8, 9 y 10, mientras que los cuatro motores correspondientes al movimiento de las patas están conectados a los pines 1, 2, 3 y 4. Esta configuración es orientativa y los pines descritos pueden modificarse según las necesidades del proyecto.
 
