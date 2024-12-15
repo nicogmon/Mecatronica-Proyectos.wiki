@@ -84,8 +84,8 @@ Por otra parte, dada la necesidad de alimentación de los motores, utilizaremos 
 
 Para nuestro desarrollo, la placa utilizada ha sido la anteriormente descrita, pero también podemos usar placas como la Arduino Uno. En este caso, debemos tener en cuenta que la potencia de la batería de litio deberá suministrarse a través de una protoboard, de manera que conectemos cada motor a la corriente de la batería. En este escenario, solo conectamos directamente a la placa los pines correspondientes a la transmisión de datos, por los cuales realizaremos el control de los motores.
 
+![image](https://github.com/user-attachments/assets/d0446873-70b1-40b3-bc48-f9b022d06163)
 
-![image](https://github.com/user-attachments/assets/e5b70cfd-eff7-4760-92ce-9a0770b17546)
 
 ***
 
