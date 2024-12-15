@@ -86,6 +86,8 @@ Como hemos dicho anteriormente las patas en un principio iban a estar a los late
 
 ![image](https://github.com/user-attachments/assets/ff406c51-2730-4451-95c7-a129f49b2812)
 
+![Screencast from 2024-12-15 19-58-53](https://github.com/user-attachments/assets/1141d0ce-941f-4845-aef0-af88e4b14a6b)
+
 ![image](https://github.com/user-attachments/assets/21831980-bce4-42b3-9003-eace05903016)
 
 
