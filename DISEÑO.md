@@ -13,7 +13,7 @@ Movimiento cuadrupedo:
 
 ![WhatsApp Video 2024-12-09 at 12 14 10](https://github.com/user-attachments/assets/d3dedce1-309e-46d7-8cae-603e5da69bcc)
 
-### **>>>>>> CABEZA**
+## **CABEZA**
 En cuanto al diseño de la cabeza del ajolote, hemos tratado de replicar de forma artística sus características por lo que no hemos seguidos unas medidas ya que no nos interesaba que fuese exacto o con matices precisos. En conclusión, el fin era meramente conseguir recrearlo lo mejor posible y después escalarlo a nuestras necesidades a la hora de imprimirlo.
 
 Para realizar la parte principal de la cara realizamos una serie de operaciones de corte entre una esfera y cubos para obtener la siguiente forma:
@@ -53,7 +53,7 @@ A partir de este hacemos extrusión y redondemos, generamos copias y las colocal
 
 ![Screenshot from 2024-12-14 19-28-05](https://github.com/user-attachments/assets/cbf638cd-65d5-4a36-829b-a932057be2ec)
 
-### **PATAS**
+## **PATAS**
 
 Para poder realizar el movimiento de caminar, hemos diseñado patas a partir de los siguientes sketch. El primero tiene un apoyo plano de 15mm y el segundo de 20mm, finalmente nos decantaríamos por el grande para asegurar el apoyo en el movimiento. Además, para tratar de hacer que su superficie de apoyo sea lo más continua durante el movimiento, hemos realizado un diseño curvo en la parte trasera de las patas:
 
