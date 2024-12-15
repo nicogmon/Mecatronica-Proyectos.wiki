@@ -75,6 +75,11 @@ Con extrusión y redondeo:
 
 Las patas debido a un fallo de cálculo se deben escalar a un mayor tamaño ya que no hemos podido colocarlas en el lugar pensado inicialmente sino más arriba, esto hace que necesitemos un mayor tamaño.
 
+Añadir que aunque nosotros hemos usado el diseño de las patas sin agujero para unirlas a los motores, lo hemos añadido depués en el diseño de la siguiete forma:
+
+
+![Screenshot from 2024-12-15 17-40-51](https://github.com/user-attachments/assets/e039b279-c8f8-4110-8dfb-f5cf6a572ef9)
+
 
 Página de donde hemos sacado parte del diseño:
 https://www.instructables.com/Bioinspired-Robotic-Snake/
