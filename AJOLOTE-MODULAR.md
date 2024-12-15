@@ -71,7 +71,8 @@ El montaje de las patas involucrará un soporte que también deberá imprimirse 
 ### _**Cabeza**_
 El montaje de la cabeza es sencillo: solo se debe imprimir la pieza y asegurarla con silicona caliente o un pegamento similar en la parte trasera de la primera pieza del cuerpo de nuestro ajolote.
 
-
+### _**Placa**_  
+Se ha diseñado un soporte bastante generalista para placas tipo Arduino, que consta de una base y tres salientes cilíndricos que sujetan la placa a través de los taladros que suelen tener. Este soporte también se sujetará a la parte superior del ajolote de manera que no pueda resultar dañado durante el movimiento del mismo. 
 
 
 ## _**Circuito**_  
