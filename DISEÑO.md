@@ -80,7 +80,16 @@ Añadir que aunque nosotros hemos usado el diseño de las patas sin agujero para
 
 ![Screenshot from 2024-12-15 17-40-51](https://github.com/user-attachments/assets/e039b279-c8f8-4110-8dfb-f5cf6a572ef9)
 
+## **Soporte para las patas**
+
+Como hemos dicho anteriormente las patas en un principio iban a estar a los laterales de los eslabones, sin embargo esta idea fue descartada, ya que en dicho sitio, el movimiento serpenteante del ajolote podía chocar con los motores y además la superficie donde habia que pegarlos era escasa. Por tanto diseñamos estos soportes que van encima de 2 de los modulos con los motores atornillados a estos.
+
+![image](https://github.com/user-attachments/assets/ff406c51-2730-4451-95c7-a129f49b2812)
+
+![image](https://github.com/user-attachments/assets/21831980-bce4-42b3-9003-eace05903016)
+
 
 Página de donde hemos sacado parte del diseño:
 https://www.instructables.com/Bioinspired-Robotic-Snake/
+
 
