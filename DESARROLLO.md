@@ -18,10 +18,6 @@
 
 ## Módulos
 
-Para las patas hemos tenido que hacer un agujero que atravesase la pata por la parte superior. Hemos unido el tornillo a los motores por dicho agujero y lo hemos fijado con superglue para asegurar que el movimiento del tornillo coincidiese a la perfección con el del motor
-
-![WhatsApp Image 2024-12-15 at 19 39 26](https://github.com/user-attachments/assets/4c3c061e-b6c7-453f-87fe-32c2dc14f3e7)
-
 ### _**Eslabones**_  
 Los eslabones que conforman el cuerpo de nuestro ajolote están impresos en 3D utilizando el PLA mencionado anteriormente. En nuestro caso, tuvimos que limar el enganche con forma de hélice/pala de la pieza, ya que las hélices del motor no encajaban correctamente.
 
@@ -67,8 +63,8 @@ El montaje de las patas involucrará un soporte que también deberá imprimirse 
 4. Fijar la pata introduciendo el tornillo de métrica 3 en el orificio de sujeción de las piezas del motor.
 5. Repetir el procedimiento con la otra pata.
 6. Fijar este conjunto de piezas al ajolote utilizando velcro o cualquier sistema de sujeción suficientemente resistente. **Se recomienda asegurar que las patas estén colocadas a una distancia simétrica con respecto a la longitud del ajolote para garantizar un buen equilibrio.**
- 
- 
+
+![WhatsApp Image 2024-12-15 at 19 39 26](https://github.com/user-attachments/assets/4c3c061e-b6c7-453f-87fe-32c2dc14f3e7)
 
 ### _**Cabeza**_
 El montaje de la cabeza es sencillo: solo se debe imprimir la pieza y asegurarla con silicona caliente o un pegamento similar en la parte trasera de la primera pieza del cuerpo de nuestro ajolote.
