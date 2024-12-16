@@ -67,6 +67,10 @@ El montaje de las patas involucrará un soporte que también deberá imprimirse 
 
 ![WhatsApp Image 2024-12-15 at 19 39 26](https://github.com/user-attachments/assets/4c3c061e-b6c7-453f-87fe-32c2dc14f3e7)
 
+![WhatsApp Image 2024-12-16 at 19 35 07](https://github.com/user-attachments/assets/dfd1f712-68ec-45bf-9d40-9655a755700c)
+
+
+
 #### _**Cabeza**_
 El montaje de la cabeza es sencillo: solo se debe imprimir la pieza y asegurarla con silicona caliente o un pegamento similar en la parte trasera de la primera pieza del cuerpo de nuestro ajolote.
 
