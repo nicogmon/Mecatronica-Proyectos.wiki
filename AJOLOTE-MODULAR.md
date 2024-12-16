@@ -12,11 +12,6 @@ Sin embargo, queríamos que nuestro proyecto se diferenciara de los demás, por 
 
 Para llevarlo a cabo, encontramos unas piezas modulares que podían servir para construir el cuerpo de la serpiente. Sin embargo, basarnos en esas piezas implicaba también el uso de unos motores específicos que, como se verá en el apartado de desarrollo, nos han ocasionado algunas dificultades.
 
-
-***
-
-## Archivos
-
 ***
 
 ## Demostraciones
