@@ -92,6 +92,8 @@ La pieza se compone de una base con 4 paredes en las esquinas con agujeros para 
 
 ![image](https://github.com/user-attachments/assets/21831980-bce4-42b3-9003-eace05903016)
 
+Archivo del diseño: https://github.com/nicogmon/Mecatronica-Proyectos/blob/main/soporte_patas_bien.FCStd
+
 
 Página de donde hemos sacado parte del diseño:
 https://www.instructables.com/Bioinspired-Robotic-Snake/
