@@ -90,6 +90,14 @@ Añadir que aunque nosotros hemos usado el diseño de las patas sin agujero para
 
 ![Screenshot from 2024-12-15 17-40-51](https://github.com/user-attachments/assets/e039b279-c8f8-4110-8dfb-f5cf6a572ef9)
 
+
+## **SOPORTE PARA LA PLACA**
+Hemos realizado el siguiente diseño simple para poder colocar la placa y sujetarla al cuerpo del ajolote:
+
+![Screenshot from 2024-12-16 19-17-30](https://github.com/user-attachments/assets/340f7d9b-35f5-4840-8e1c-858d712959c8)
+
+![Screenshot from 2024-12-16 19-18-08](https://github.com/user-attachments/assets/ebb24726-24db-4195-a195-932014439ce9)
+
 ## **SOPORTE PARA LAS PATAS**
 
 Como hemos dicho anteriormente las patas en un principio iban a estar a los laterales de los eslabones, sin embargo esta idea fue descartada, ya que en dicho sitio, el movimiento serpenteante del ajolote podía chocar con los motores y además la superficie donde habia que pegarlos era escasa. Por tanto diseñamos estos soportes que van encima de 2 de los modulos con los motores atornillados a estos.
