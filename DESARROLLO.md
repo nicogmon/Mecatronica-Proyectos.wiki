@@ -59,10 +59,11 @@ El montaje de las patas involucrará un soporte que también deberá imprimirse 
 **_Pasos:_**  
 1. Introducir los dos motores en el soporte y asegurarlos con tornillos de métrica 3.
 2. Taladrar un agujero de métrica 3 en las patas a la altura deseada (también está disponible una pieza con el taladro ya realizado).
-3. Fijar el tornillo de métrica 3 a la pata: introducirlo por completo y aplicar silicona caliente en los orificios de la pata para asegurar el tornillo, de manera que se transmita el movimiento del tornillo a la pata.
+3. Fijar el tornillo de métrica 3 a la pata: introducirlo por completo y aplicar pegamento instantáneo de cianocrilto en los orificios de la pata y el motor para asegurar el tornillo, de manera que se transmita el movimiento del tornillo a la pata y al motor evitando que se afloje.
 4. Fijar la pata introduciendo el tornillo de métrica 3 en el orificio de sujeción de las piezas del motor.
 5. Repetir el procedimiento con la otra pata.
 6. Fijar este conjunto de piezas al ajolote utilizando velcro o cualquier sistema de sujeción suficientemente resistente. **Se recomienda asegurar que las patas estén colocadas a una distancia simétrica con respecto a la longitud del ajolote para garantizar un buen equilibrio.**
+7. Sujetar el soporte de la placa y el soporte de las patas al cuerpo del ajolote. En nuestro caso hemos empleado velcros.
 
 ![WhatsApp Image 2024-12-15 at 19 39 26](https://github.com/user-attachments/assets/4c3c061e-b6c7-453f-87fe-32c2dc14f3e7)
 
