@@ -69,6 +69,7 @@ El montaje de las patas involucrará un soporte que también deberá imprimirse 
 
 ![WhatsApp Image 2024-12-16 at 19 35 07](https://github.com/user-attachments/assets/dfd1f712-68ec-45bf-9d40-9655a755700c)
 
+![WhatsApp Image 2024-12-16 at 19 36 13](https://github.com/user-attachments/assets/efba0f68-e359-4b24-9342-220c685a173e)
 
 
 #### _**Cabeza**_
