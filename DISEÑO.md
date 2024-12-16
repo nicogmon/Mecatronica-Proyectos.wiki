@@ -53,6 +53,8 @@ A partir de este hacemos extrusión y redondemos, generamos copias y las colocal
 
 ![Screenshot from 2024-12-14 19-28-05](https://github.com/user-attachments/assets/cbf638cd-65d5-4a36-829b-a932057be2ec)
 
+Enlace directo al archivo de la cabeza: [Cabeza_ajolote](https://github.com/nicogmon/Mecatronica-Proyectos/blob/main/Cabeza-ajolote.FCStd)
+
 
 ## **ESLABÓN**
 Esta pieza es el eslabón del ajolote. Es una pieza obtenido de un proyecto ya existente la cual hemos copiado para que sea modificable.
@@ -60,7 +62,7 @@ Esta pieza es el eslabón del ajolote. Es una pieza obtenido de un proyecto ya e
 
 ![Screenshot from 2024-12-16 19-03-51](https://github.com/user-attachments/assets/88bf8072-f1b0-4e7a-9eda-47728e1ffbb0)
 
-
+Enlace directo al archivo del eslabón: [Eslabón_ajolote](https://github.com/nicogmon/Mecatronica-Proyectos/blob/main/Eslabon_ajolote.FCStd)
 
 
 ## **PATAS**
@@ -90,6 +92,7 @@ Añadir que aunque nosotros hemos usado el diseño de las patas sin agujero para
 
 ![Screenshot from 2024-12-15 17-40-51](https://github.com/user-attachments/assets/e039b279-c8f8-4110-8dfb-f5cf6a572ef9)
 
+Enlace directo al archivo de la pata: [Pata_ajolote](https://github.com/nicogmon/Mecatronica-Proyectos/blob/main/pata.FCStd)
 
 ## **SOPORTE PARA LA PLACA**
 Hemos realizado el siguiente diseño simple para poder colocar la placa y sujetarla al cuerpo del ajolote:
@@ -97,6 +100,8 @@ Hemos realizado el siguiente diseño simple para poder colocar la placa y sujeta
 ![Screenshot from 2024-12-16 19-17-30](https://github.com/user-attachments/assets/340f7d9b-35f5-4840-8e1c-858d712959c8)
 
 ![Screenshot from 2024-12-16 19-18-08](https://github.com/user-attachments/assets/ebb24726-24db-4195-a195-932014439ce9)
+
+Enlace directo al soporte de la placa: [Soporte_placa](https://github.com/nicogmon/Mecatronica-Proyectos/blob/main/Soporte_placa.FCStd)
 
 ## **SOPORTE PARA LAS PATAS**
 
