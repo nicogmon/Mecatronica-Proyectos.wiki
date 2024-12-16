@@ -53,6 +53,16 @@ A partir de este hacemos extrusión y redondemos, generamos copias y las colocal
 
 ![Screenshot from 2024-12-14 19-28-05](https://github.com/user-attachments/assets/cbf638cd-65d5-4a36-829b-a932057be2ec)
 
+
+## **ESLABÓN**
+Esta pieza es el eslabón del ajolote. Es una pieza obtenido de un proyecto ya existente la cual hemos copiado para que sea modificable.
+![Screenshot from 2024-12-16 19-09-28](https://github.com/user-attachments/assets/f317b8bb-21d4-4c34-9ba9-61309d7aa39f)
+
+![Screenshot from 2024-12-16 19-03-51](https://github.com/user-attachments/assets/88bf8072-f1b0-4e7a-9eda-47728e1ffbb0)
+
+
+
+
 ## **PATAS**
 
 Para poder realizar el movimiento de caminar, hemos diseñado patas a partir de los siguientes sketch. El primero tiene un apoyo plano de 15mm y el segundo de 20mm, finalmente nos decantaríamos por el grande para asegurar el apoyo en el movimiento. Además, para tratar de hacer que su superficie de apoyo sea lo más continua durante el movimiento, hemos realizado un diseño curvo en la parte trasera de las patas:
