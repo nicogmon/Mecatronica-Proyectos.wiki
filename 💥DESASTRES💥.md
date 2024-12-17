@@ -1,5 +1,9 @@
 # Desastres
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/14f0b924-b9f0-48fb-a1fc-69f7ff378b78" width="900"/>
+</p>
+
 Ayer tuvimos un error humano al conectar la corriente de la batería a un pin que no debíamos. Esto resultó en una serie de catastróficas desdichas, las cuales provocaron la pérdida de la placa bq zum core y uno de los puertos USB del portátil de Ana. 🥴
 
 <p align="center">
