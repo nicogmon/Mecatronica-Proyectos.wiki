@@ -92,6 +92,8 @@ Para nuestro desarrollo, la placa utilizada ha sido la anteriormente descrita, p
 
 ![image](https://github.com/user-attachments/assets/d0446873-70b1-40b3-bc48-f9b022d06163)
 
+Cabe recalcar que sin un controlador de voltaje no se puede llevar a cabo este circuito.
+
 
 
 
