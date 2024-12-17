@@ -137,3 +137,12 @@ Una de las primeras ideas que tuvimos para lograr el movimiento fue utilizar rue
 Debido al elevado costo de ruedas especialmente diseñadas para esta tarea, decidimos experimentar con rodamientos sobrantes de la estructura del robot. Para mejorar su agarre, les aplicamos una capa de silicona. Dado que solo disponíamos de cuatro rodamientos, los colocamos en pares: dos en la parte delantera y dos en la parte trasera.
 
 Sin embargo, debido a la forma en que habíamos diseñado las ruedas y a su sistema de fijación, estas solo permitían movimiento en una única dirección. Esto, sumado al tipo de movimiento diseñado dados los problemas previamente mencionados, hizo que las ruedas fueran altamente ineficientes. Además, generaban una gran inestabilidad que provocaba que el robot cayera hacia un costado, dejándolo inutilizable.
+
+
+## Futuras mejoras
+
+Si este proyecto tuviera más presupuesto y más tiempo de desarrollo se podrían implementar mejoras como:
+- Crear un cuerpo o carcasa para ocultar los motores, cables y placa para que quede estéticamente bonito, darle forma de ajolote y proteger los componentes 
+- Hacer el ajolote impermeable y hacer pruebas para que funcione bajo el agua
+- Añadirle una cámara para labores de investigación, exploración o educativas
+- Hacerlo caminar ya que por desgracia no hemos podido probarlo debido a perdidas de hardware a última hora
