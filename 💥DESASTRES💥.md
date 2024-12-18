@@ -20,5 +20,5 @@ Ayer tuvimos un error humano al conectar la corriente de la batería a un pin qu
 Como posibles soluciones hemos pensado en dos opciones:
 
 - Comprar una nueva placa que soporte el voltaje de la batería como la zum bq core
-- Implementarle un regulador de voltaje a otra placa cualquiera para que los motores no se quemen
+- Implementar el circuito con una placa arduino o de arquitectura similar utilizando un regulador Step-Down para conseguir un voltaje adecuado para los motores.
 
