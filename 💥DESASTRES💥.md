@@ -15,3 +15,10 @@ Ayer tuvimos un error humano al conectar la corriente de la batería a un pin qu
 </p>
 
 
+### Posibles soluciones
+
+Como posibles soluciones hemos pensado en dos opciones:
+
+- Comprar una nueva placa que soporte el voltaje de la batería como la zum bq core
+- Implementarle un regulador de voltaje a otra placa cualquiera para que los motores no se quemen
+
