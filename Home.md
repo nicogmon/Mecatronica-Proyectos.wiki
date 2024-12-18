@@ -17,4 +17,4 @@ Si tienes preguntas, comentarios o sugerencias, ¡no dudes en participar! 😊
 
 ---
 
-👉 **Comienza explorando desde [aquí](https://github.com/nicogmon/Mecatronica-Proyectos/wiki/AJOLOTE-MODULAR)**.  
+👉 **Comienza explorando desde [aquí](https://github.com/nicogmon/Mecatronica-Proyectos/wiki/%F0%9F%A6%8EAJOLOTE-MODULAR%F0%9F%A6%8E)**.  
